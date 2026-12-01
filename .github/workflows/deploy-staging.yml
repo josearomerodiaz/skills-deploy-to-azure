@@ -134,7 +134,7 @@ jobs:
           creds: ${{ secrets.AZURE_CREDENTIALS }}
 
       # Login en el registro donde está almacenada nuestra imagen
-      - uses: azure/docker-login@v1
+      - uses: azure/docker-login@v2
         with:
           login-server: ${{env.IMAGE_REGISTRY_URL}}
           username: ${{ github.actor }}
